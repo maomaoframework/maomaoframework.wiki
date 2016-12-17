@@ -1,6 +1,6 @@
 
 # maomaoframework
-Maomaoframework是一个分布式高性能基于服务的Java应用程序框架．Maomaoframework集成了Spring/Hibernate/ZeroC Ice等很多第三方组件，用于简化开发．
+Maomaoframework是一个分布式高性能基于服务的Java应用程序框架．Maomaoframework集成了Spring/Hibernate/ZeroC Ice等很多第三方组件，用于简化开发．\n
 ZeroC Ice: Maomaoframework
 ZeroC Ice : Maomaoframework integrates ZeroC Ice to provide RPC protocol that can be used　for other programs.
 Redis : Maomaoframework provides support for Redis distributed cache. Maomaoframework data access module will be able to cache data directly to the Redis server, in order to improve the performance of the system.
