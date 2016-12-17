@@ -13,5 +13,12 @@ Maomaoframework是一个分布式基于服务的Java应用程序框架．Maomaof
 ## 安装
 从这里[下载MMServer](https://github.com/maomaoframework/maomaoframework/releases)．在启动MMServer之前，你需要配置好JAVA_HOME环境变量（有关JAVA_HOME环境变量的配置不在本文所述范围，请自行参考其他相关文档）．
 
-
+## MMServer
+MMServer目录如下：
+* bin - 包含了相关命令行工具
+* conf - 包含了服务器的相关配置文件
+* logs - 运行日志目录
+* apps - 默认应用所存放的目录
+* temp - 临时目录
+* work - 相关本地临时文件目录
 　　　
