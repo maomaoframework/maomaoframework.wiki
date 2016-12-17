@@ -27,5 +27,3 @@ MMServer目录如下：
 
 ## 停止服务器
 执行MMServer/bin/mmadmin -stop 即可停止MMServer服务．
-
-## 相关命令　　　
