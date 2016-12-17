@@ -21,4 +21,11 @@ MMServer目录如下：
 * apps - 默认应用所存放的目录
 * temp - 临时目录
 * work - 相关本地临时文件目录
-　　　
+
+## 启动服务器
+启动MMServer很简单，在MMServer/bin目录下执行startup.sh/startup.bat即可，无需指定参数
+
+## 停止服务器
+执行MMServer/bin/mmadmin -stop 即可停止MMServer服务．
+
+## 相关命令　　　
