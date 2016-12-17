@@ -9,3 +9,7 @@ Maomaoframework是一个分布式基于服务的Java应用程序框架．Maomaof
 * 开发工具 : Maomaoframework提供了MMServer服务器和一个基于Eclipse Plugin技术的开发插件，以方便快速搭建应用程序．
 * 管理 : Maomaoframework 提供了相关命令行管理工具和一个基于Web的管理控制台．
 * 分布式 : Maomaoframework提供了分布式应用管理／分布式缓存管理／分布式任务管理等相关模块，可以对分布式体系架构的应用进行多方面的管理和维护．
+
+# 安装
+[下载MMServer](https://github.com/maomaoframework/maomaoframework/releases)，
+　　　
