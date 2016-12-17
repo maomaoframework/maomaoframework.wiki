@@ -2,10 +2,10 @@
 # maomaoframework
 Maomaoframework是一个分布式基于服务的Java应用程序框架．Maomaoframework集成了Spring/Hibernate/ZeroC Ice等很多第三方组件，用于简化开发．
 
-ZeroC Ice: Maomaoframework采用ZeroC Ice做为服务框架，为其他应用程序提供了基于RPC协议的服务调用．
-Redis : Maomaoframework提供了对Redis服务的支持．并在数据访问层提供了内嵌的Redis数据缓存集成，以提高系统性能．
-Hibernate as a JPA provider : Maomaoframework数据访问层可支持JDBC和Hibernate两种方式．并提供了分布式数据缓存处理．
-Spring : Maomaoframework集成了Spring对bean的生命周期管理．
-开发工具 : Maomaoframework提供了MMServer服务器和一个基于Eclipse Plugin技术的开发插件，以方便快速搭建应用程序．
-管理 : Maomaoframework 提供了相关命令行管理工具和一个基于Web的管理控制台．
-分布式 : Maomaoframework提供了分布式应用管理／分布式缓存管理／分布式任务管理等相关模块，可以对分布式体系架构的应用进行多方面的管理和维护．
+* ZeroC Ice: Maomaoframework采用ZeroC Ice做为服务框架，为其他应用程序提供了基于RPC协议的服务调用．
+* Redis : Maomaoframework提供了对Redis服务的支持．并在数据访问层提供了内嵌的Redis数据缓存集成，以提高系统性能．
+* Hibernate as a JPA provider : Maomaoframework数据访问层可支持JDBC和Hibernate两种方式．并提供了分布式数据缓存处理．
+* Spring : Maomaoframework集成了Spring对bean的生命周期管理．
+* 开发工具 : Maomaoframework提供了MMServer服务器和一个基于Eclipse Plugin技术的开发插件，以方便快速搭建应用程序．
+* 管理 : Maomaoframework 提供了相关命令行管理工具和一个基于Web的管理控制台．
+* 分布式 : Maomaoframework提供了分布式应用管理／分布式缓存管理／分布式任务管理等相关模块，可以对分布式体系架构的应用进行多方面的管理和维护．
